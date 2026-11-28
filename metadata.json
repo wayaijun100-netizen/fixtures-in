@@ -1,0 +1,6 @@
+{
+  "name": "Kabaddi Fixture Broadcast Engine",
+  "description": "Live Kabaddi match fixture editor and animated HTML broadcast overlay engine for vMix YouTube streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

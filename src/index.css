@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-broadcast {
+    font-family: 'Barlow Condensed', Impact, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Broadcast metallic FIXTURE text sheen */
+.fixture-chrome-text {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e5e7eb 24%,
+    #ffffff 45%,
+    #cbd5e1 62%,
+    #ffffff 82%,
+    #d1d5db 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.72));
+}
+
+/* Diagonal pearl-white specular sheen matching reference bars */
+.match-bar-white {
+  background: linear-gradient(
+    118deg,
+    #e2e4e9 0%,
+    #ffffff 24%,
+    #ffffff 54%,
+    #fdf1f2 72%,
+    #fff7f7 100%
+  );
+}
+
+/* Crimson bevel tab matching reference */
+.match-bar-red {
+  background: linear-gradient(135deg, #d80000 0%, #b40000 58%, #8f0000 100%);
+}
+
+/* By Teams left dark-to-crimson cap */
+.by-teams-cap {
+  background: linear-gradient(90deg, #b00000 0%, #6c0000 55%, #300000 100%);
+}
+
+/* Subtle broadcast light sweep */
+@keyframes broadcast-sheen-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  65% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateX(240%) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+.sheen-sweep {
+  animation: broadcast-sheen-sweep 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheen-sweep {
+    animation: none;
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "boardMode": "fixture-list",
+  "headerTitle": "FIXTURE",
+  "bannerText": "KABADDI CHAMPIONSHIP LIVE",
+  "leftColumnHeader": "TEAM NAMES",
+  "rightColumnHeader": "TEAM NAMES",
+  "vsLabel": "V/s",
+  "byTeamsTitle": "BY TEAMS",
+  "showByTeams": true,
+  "matches": [
+    {
+      "id": "m-1",
+      "time": "10:00AM",
+      "teamA": "RED STAR KANICHIRA (B)",
+      "teamB": "VIJAY ACHAMTHURUTHI"
+    },
+    {
+      "id": "m-2",
+      "time": "10:20 AM",
+      "teamA": "SABARI KARUVALAM",
+      "teamB": "NAVODAYA KANDAMKUTTICHAL"
+    },
+    {
+      "id": "m-3",
+      "time": "10:40AM",
+      "teamA": "RED STAR KOOKOT",
+      "teamB": "EMS MUZHAKEEL"
+    },
+    {
+      "id": "m-4",
+      "time": "11:00AM",
+      "teamA": "SHAKTHI NEERALI",
+      "teamB": "AKG ORKULAM"
+    },
+    {
+      "id": "m-5",
+      "time": "11:20AM",
+      "teamA": "POPULA MAICHA",
+      "teamB": "REDSTAR PILICODE"
+    },
+    {
+      "id": "m-6",
+      "time": "11:40AM",
+      "teamA": "SABARI THEERTHAMKARA",
+      "teamB": "SHARK FRIENDS PADANNAKKAD"
+    },
+    {
+      "id": "m-7",
+      "time": "12:00PM",
+      "teamA": "AKG MAICHA",
+      "teamB": "RED STAR OZHINHAVALAPPU"
+    },
+    {
+      "id": "m-8",
+      "time": "12:20PM",
+      "teamA": "RAJEEV YOUTH KADINJIMOOLA",
+      "teamB": "NAVAJYOTHI PADINJATAM KOZHUVAL"
+    }
+  ],
+  "byTeams": [
+    {
+      "id": "bt-1",
+      "name": "RED STAR KANICHIRA"
+    },
+    {
+      "id": "bt-2",
+      "name": "RED STAR KURUNTHOOR"
+    },
+    {
+      "id": "bt-3",
+      "name": "INDIRA YOUTH ACHAMTHURUTHI"
+    },
+    {
+      "id": "bt-4",
+      "name": "SANJAY PADANNA"
+    },
+    {
+      "id": "bt-5",
+      "name": "SANGAM KOYAMBURAM"
+    },
+    {
+      "id": "bt-6",
+      "name": "AKG ORIE"
+    },
+    {
+      "id": "bt-7",
+      "name": "PEOPLES ERINJIKEEL"
+    },
+    {
+      "id": "bt-8",
+      "name": "ARJUNA ACHERY"
+    }
+  ],
+  "bracket": {
+    "labels": {
+      "round1": "PRE-QUARTER",
+      "quarterFinal": "QUARTER FINAL",
+      "semiFinal": "SEMI FINAL",
+      "winner": "WINNER"
+    },
+    "round1": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "quarterFinals": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semiFinals": [
+      "",
+      ""
+    ],
+    "winner": ""
+  },
+  "visibility": "in",
+  "animationPreset": "slanted-sweep",
+  "animationSpeed": 1,
+  "aspectMode": "16:9",
+  "bgMode": "stadium",
+  "sequenceId": 2,
+  "updatedAt": "2026-11-28T02:35:52.621Z"
+}
