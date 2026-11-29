@@ -1,0 +1,9 @@
+Try
+    Using client As New System.Net.WebClient()
+        client.Proxy = Nothing
+        client.Headers(System.Net.HttpRequestHeader.ContentType) = "application/json"
+        client.UploadString("http://127.0.0.1:3001/api/trigger", "POST", "{""action"":""out""}")
+    End Using
+Catch ex As Exception
+    Console.WriteLine(ex.Message)
+End Try
